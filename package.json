@@ -1,0 +1,17 @@
+{
+  "name": "stowe-web-backend",
+  "version": "1.0.0",
+  "description": "",
+  "author": "Mike Stowe",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "pg": "^8.23.1"
+  }
+}
